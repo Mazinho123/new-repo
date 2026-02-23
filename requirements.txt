@@ -1,0 +1,32 @@
+# RAG Q&A System - Python Dependencies
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Data & Validation
+pydantic==2.5.0
+numpy==1.24.3
+
+# Embeddings & Vector Search
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+# For GPU support, use: faiss-gpu==1.7.4
+
+# Document Processing
+PyPDF2==3.0.1
+
+# LLM Integration
+openai==1.3.8
+google-generativeai==0.3.0  # For Google Gemini API
+groq==0.4.1  # For Groq API
+requests==2.31.0  # For Ollama and API calls
+
+# Development & Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# Utilities
+python-dotenv==1.0.0
